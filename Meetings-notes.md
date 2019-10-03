@@ -6,9 +6,9 @@
 
 * October 3rd, 1:30 pm - 3:45 pm
 * Attendance 
-**  Everyone attended this meeting
+* *  Everyone attended this meeting
 * Changes since the last meeting
-**  Got everyone on the same page on the project goal and why we are building this app
+* *  Got everyone on the same page on the project goal and why we are building this app
 * Any decisions made
 * * Decided on the tasks that each person must work on
 * Topics discussed
