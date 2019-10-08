@@ -1,6 +1,5 @@
-
-Estimated time: 
-Risk: 
-Priority: 
-Validation (Test): 
-Story Points: 
+* * Estimated time: 
+* Risk: 
+* Priority: 
+* Validation (Test): 
+* Story Points: 
