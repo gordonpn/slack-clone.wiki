@@ -1,4 +1,4 @@
-* * Estimated time: 
+* Estimated time: 
 * Risk: 
 * Priority: 
 * Validation (Test): 
