@@ -22,3 +22,26 @@
 * * Mack: #32 When a user creates a channel, add that channel to the user's channel list
 * Next meeting date and time
 * * October 10th, 1:30 pm
+
+* October 3rd, 3:00 pm - 3:45 pm
+* Attendance 
+* *  Everyone attended this meeting
+* Changes since the last meeting
+* * Users can now create a channel
+* * Users can also invite other users to a channel
+* * CSS changes
+* Any decisions made
+* * Decided on the tasks that each person must work on
+* Topics discussed
+* * Discussed how we will make it so that the channel will appear on the list without refreshing the page
+* * Discussed how we will implement the message sending component
+* * Discussed how we will implement a delete channel button, deleting or archiving it
+* * Unit Testing
+* * Web Tokens
+* Which tasks assigned to who
+* * Alejandro: #10 Testing Infrastructure (Back-End)
+* * Gordon: #22 Show Users in Chatrooom
+* * Sujan: #31 Error Handling
+* * Mack: #10 Testing Infrastructure (Front End)
+* Next meeting date and time
+* * October 17th, 1:30 pm
