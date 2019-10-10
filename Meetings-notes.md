@@ -23,6 +23,7 @@
 * Next meeting date and time
 * * October 10th, 1:30 pm
 
+# 2019-10-10
 * October 3rd, 3:00 pm - 3:45 pm
 * Attendance 
 * *  Everyone attended this meeting
