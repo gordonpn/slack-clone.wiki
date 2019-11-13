@@ -41,7 +41,7 @@
 * * Web Tokens
 * Which tasks assigned to who
 * * Alejandro: #10 Testing Infrastructure (Back-End)
-* * Gordon: #22 Show Users in Chatrooom
+* * Gordon: #22 Show Users in Chatroom
 * * Sujan: #31 Error Handling
 * * Mack: #10 Testing Infrastructure (Front End)
 * Next meeting date and time
@@ -54,7 +54,7 @@
 * Changes since the last meeting
 * * The channel will appear on the list without refreshing the page
 * * implement a delete channel button, deleting or archiving it
-* * Some Unit Testing done, progressing
+* * Some Unit Testing is done, progressing
 * * CSS changes
 * Any decisions made
 * * Decided on the tasks that each person must work on
@@ -73,7 +73,7 @@
 * * Everyone attended this meeting
 * Changes since the last meeting
 * * Users can now message each other (Core Feature)
-* * More work done on unit testing
+* * More work is done on unit testing
 * Any decisions made
 * * Decided the user stories for next sprint
 * * Decided on the tasks that each person must work on
@@ -97,5 +97,45 @@
 * * Decided on the user stories for Sprint 4
 * Topics discussed
 * * How to do proper login with password
+* * More structure to the file organization
 * Next meeting date and time
 * November 7th, 1:30 pm
+
+# 2019-11-7
+* Nov 7th, 1:30 pm-2:30pm
+* Attendance
+* * Everyone attended this meeting
+* Changes since the last meeting
+* * Implemented a consistent coding style
+* * Display the name of the chat room instead of ID
+* * User receives a notification when invited to a channel
+* * Added a user is typing pop-up
+* Any decisions made
+* * Decided to implement a dark mode
+* * Decided to display a pop up when a wrong username is entered
+* Topics discussed
+* * Fixing the last detail with acceptance test to have different paths
+* * Whether to implement displaying online users
+* * Implementing more test cases
+* Next meeting date and time
+* November 14th, 1:30 pm
+
+# 2019-11-7
+* Nov 7th, 1:30 pm-2:30pm
+* Attendance
+* * Everyone attended this meeting
+* Changes since the last meeting
+* * Finished back-end unit tests
+* * Finished front-end unit tests
+* * Fixed bugs and conflicts
+* * Displaying list of users
+* * Implemented dark mode
+* * Displaying a pop up when a wrong username is entered
+* Topics discussed
+* * What are the last issues to focus on
+* * How to improve the final product before the presentation
+* * Distributed work for the presentation
+* * Distributed work for the paper
+* Next meeting date and time
+* November 21st, 1:30 pm
+
