@@ -2,7 +2,7 @@
 
 * Decided on a MERN stack
 
-# 2019-10-3
+# 2019-10-03
 
 * October 3rd, 1:30 pm - 3:45 pm
 * Attendance 
@@ -101,7 +101,7 @@
 * Next meeting date and time
 * November 7th, 1:30 pm
 
-# 2019-11-7
+# 2019-11-07
 * Nov 7th, 1:30 pm-2:30pm
 * Attendance
 * * Everyone attended this meeting
@@ -120,8 +120,8 @@
 * Next meeting date and time
 * November 14th, 1:30 pm
 
-# 2019-11-7
-* Nov 7th, 1:30 pm-2:30pm
+# 2019-11-14
+* Nov 14th, 1:30 pm-2:30pm
 * Attendance
 * * Everyone attended this meeting
 * Changes since the last meeting
@@ -136,6 +136,4 @@
 * * How to improve the final product before the presentation
 * * Distributed work for the presentation
 * * Distributed work for the paper
-* Next meeting date and time
-* November 21st, 1:30 pm
 
